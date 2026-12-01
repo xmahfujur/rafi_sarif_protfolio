@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: rafi-sarif-portfolio
-    runtime: static
-    buildCommand: test -s public/index.html
-    staticPublishPath: ./public
