@@ -1,0 +1,16 @@
+# Rafi Sarif portfolio on Render
+
+Extract this ZIP and commit its contents to your Git repository. Keep `render.yaml` and the `public/` directory at the top level.
+
+## Render settings
+
+- Service type: Static Site
+- Root Directory: leave empty
+- Build Command: `test -s public/index.html`
+- Publish Directory: `public`
+
+In the Render dashboard, select **New > Static Site**, connect the repository, enter the settings above, and choose **Deploy Static Site**. The site is already built, so the command checks that the homepage exists. Render serves the files directly from `public/`.
+
+Alternatively, choose **New > Blueprint** and select the repository to use the included `render.yaml`.
+
+After deployment, open the Render URL and select **Download CV** to download the original PDF. To preview offline, open `public/index.html` in a browser.
